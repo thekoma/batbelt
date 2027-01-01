@@ -1,6 +1,6 @@
 # 📦 Batbelt Packages
 
-Last updated: 2026-12-01 20:18:25 UTC
+Last updated: 2027-01-01 10:31:28 UTC
 
 ## Alpine Packages
 | Package | Version | linux/amd64 | linux/arm64 | linux/arm/v8 | linux/arm/v7 | linux/arm/v6 |
@@ -70,7 +70,7 @@ Last updated: 2026-12-01 20:18:25 UTC
 | coreutils | 9.8-r1 | ✅ | ✅ | ✅ | ✅ | ✅ |
 | conntrack-tools | tools-1.4.8-r0 | ✅ | ✅ | ✅ | ✅ | ✅ |
 | ceph-utils | not found | ✅ | ✅ | ✅ | ✅ | ✅ |
-| busybox-extras | extras-1.37.0-r31 | ✅ | ✅ | ✅ | ✅ | ✅ |
+| busybox-extras | extras-1.37.0-r34 | ✅ | ✅ | ✅ | ✅ | ✅ |
 | buildah | 1.42.2-r1 | ✅ | ✅ | ✅ | ✅ | ✅ |
 | bridge-utils | utils-1.7.1-r2 | ✅ | ✅ | ✅ | ✅ | ✅ |
 | bird | 3.1.6-r0 | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -78,7 +78,7 @@ Last updated: 2026-12-01 20:18:25 UTC
 | bat | 0.26.1-r0 | ✅ | ✅ | ✅ | ✅ | ✅ |
 | bash-completion | completion-2.17.0-r1 | ✅ | ✅ | ✅ | ✅ | ✅ |
 | bash | 5.3.3-r1 | ✅ | ✅ | ✅ | ✅ | ✅ |
-| apache2-utils | utils-2.4.71-r0 | ✅ | ✅ | ✅ | ✅ | ✅ |
+| apache2-utils | utils-2.4.72-r0 | ✅ | ✅ | ✅ | ✅ | ✅ |
 | zsh-vcs | vcs-5.9-r6 | ✅ | ✅ | ✅ | ✅ | ✅ |
 | httpie | 3.2.4-r1 | ✅ | ✅ | ✅ | ✅ | ✅ |
 | ansible-core | core-2.20.0-r0 | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -86,11 +86,11 @@ Last updated: 2026-12-01 20:18:25 UTC
 ## Custom Binaries
 | Binary | Version | linux/amd64 | linux/arm64 | linux/arm/v8 | linux/arm/v7 | linux/arm/v6 |
 |---------|----------|---------|---------|---------|---------|---------|
-| ctop | ctop version 0.7.7, build 11a1cb1 go1.18 | ✅ | ✅ | ❌ | ❌ | ❌ |
-| calicoctl | v3.20.6 | ✅ | ✅ | ❌ | ❌ | ❌ |
-| termshark | TShark (Wireshark) 4.6.5 (Git commit b40c46f83867). | ❌ | ✅ | ✅ | ✅ | ✅ |
+| ctop | not found | ❌ | ❌ | ❌ | ❌ | ❌ |
+| calicoctl | not found | ❌ | ❌ | ❌ | ❌ | ❌ |
+| termshark | not found | ❌ | ✅ | ✅ | ✅ | ✅ |
 | oc | installed | ✅ | ✅ | ❌ | ❌ | ❌ |
-| kubectl | v1.37.3 | ✅ | ✅ | ✅ | ✅ | ✅ |
+| kubectl | v1.38.0 | ✅ | ✅ | ✅ | ✅ | ✅ |
 
 ## Kubectl Krew Plugins
 | Plugin | Version | linux/amd64 | linux/arm64 | linux/arm/v8 | linux/arm/v7 | linux/arm/v6 |
